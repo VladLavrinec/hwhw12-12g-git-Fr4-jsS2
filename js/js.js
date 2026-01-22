@@ -69,3 +69,8 @@ class CountdownTimer {
         return String(value).padStart(2, '0');
     }
 }
+
+new CountdownTimer({
+    selector: '#timer-1',
+    targetDate: new Date('Jul 17, 2026'),
+});
